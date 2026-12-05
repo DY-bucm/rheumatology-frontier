@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-04T11:01:12.386Z",
-  "total": 171,
+  "generatedAt": "2026-12-05T03:37:05.243Z",
+  "total": 143,
   "translated": 0,
   "publishable": 0,
-  "unpublishedTranslationFailures": 171,
-  "retryPending": 171,
-  "withoutAbstract": 22,
-  "crossDisease": 12,
+  "unpublishedTranslationFailures": 143,
+  "retryPending": 143,
+  "withoutAbstract": 17,
+  "crossDisease": 10,
   "errors": [],
   "warnings": [
     "pmid-43133752: PubMed 未提供摘要",
+    "pmid-43135410: PubMed 未提供摘要",
     "pmid-43132941: PubMed 未提供摘要",
     "pmid-43130686: PubMed 未提供摘要",
     "pmid-43130001: PubMed 未提供摘要",
@@ -24,12 +25,6 @@
     "pmid-43119441: PubMed 未提供摘要",
     "pmid-43119174: PubMed 未提供摘要",
     "pmid-43118948: PubMed 未提供摘要",
-    "pmid-43114636: PubMed 未提供摘要",
-    "pmid-43113986: PubMed 未提供摘要",
-    "pmid-43113990: PubMed 未提供摘要",
-    "pmid-43111752: PubMed 未提供摘要",
-    "pmid-43109881: PubMed 未提供摘要",
-    "pmid-43108841: PubMed 未提供摘要",
-    "pmid-43108836: PubMed 未提供摘要"
+    "pmid-43114636: PubMed 未提供摘要"
   ]
 }
